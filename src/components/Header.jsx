@@ -1,7 +1,7 @@
 import React from 'react';
 
 export default function Header({ user, onLogout }) {
-  const expiryDate = new Date('2026-11-26T23:59:59');
+  const expiryDate = new Date('2026-12-26T23:59:59');
   const now = new Date();
   const diffTime = expiryDate.getTime() - now.getTime();
   const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
@@ -29,9 +29,9 @@ export default function Header({ user, onLogout }) {
         <div className="user-nav-actions">
           <span
             className={`server-expiry-nav-pill ${isUrgent ? 'urgent' : ''}`}
-            title="Server Renewal: 26 Nov 2026"
+            title="Server Renewal: 26 Dec 2026"
           >
-            <i className="fa-solid fa-clock"></i> Expires: 26 Nov
+            <i className="fa-solid fa-clock"></i> Expires: 26 Dec
           </span>
           <span className="admin-badge">
             <i className="fa-solid fa-user-shield"></i> {user?.username || 'admin'}
@@ -53,7 +53,7 @@ export default function Header({ user, onLogout }) {
           <div className="renewal-text-wrap">
             <span className="renewal-title">⚠️ Server Renewal Reminder:</span>
             <span className="renewal-desc">
-              Your server will expire on <b>26 November 2026</b>. Please renew on time to avoid service interruption.
+              Your server will expire on <b>26 December 2026</b>. Please renew on time to avoid service interruption.
             </span>
           </div>
         </div>
